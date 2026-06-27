@@ -32,7 +32,7 @@ The framework enforces structured, state-bound, auditable AI agent execution loo
 *   **[[Classification Matrix|classification-matrix]]** — Auditing the origin and generalization levels of loop assets.
 *   **[[Dependency Graph|dependency-graph]]** — How loops link together and trigger subsequent runs.
 *   **[[Traceability Matrix|traceability-matrix]]** — Ensuring requirements map 1:1 with loop definitions.
-*   **[[Extraction Report|extraction-report]]** — The history of how the library was harvested from the Conductor core platform.
+*   **[[Extraction Report|extraction-report]]** — The history of how the library was harvested from the RajaJeevanLoopEngineering core platform.
 *   **[[Generalization Report|generalization-report]]** — The methodology used to decouple rules from business configurations.
 *   **[[Validation Report|validation-report]]** — Correctness validation results for the standalone rule evaluator.
 *   **[[Compatibility Matrix|compatibility-matrix]]** — Operating system and package version test results.
