@@ -12,6 +12,7 @@ The framework enforces structured, state-bound, auditable AI agent execution loo
 *   **[[Quick Start|quick-start]]** — How to clone the library, run local validations, and kick off your first loops.
 *   **[[Project Loops Ready Reckoner|project-loops-ready-reckoner]]** — **(Highly Recommended)** A complete step-by-step sequential playbook mapping specific loops to **Greenfield**, **Brownfield**, **Modernization**, and **Incident Response** projects.
 *   **[[Migration Guide|migration-guide]]** — How to integrate this library into pre-existing codebases.
+*   **[[Developer & PM Use Cases|developer-and-pm-use-cases]]** — Practical scenarios and value propositions for engineers, architects, and product managers.
 
 ---
 
