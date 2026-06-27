@@ -23,7 +23,8 @@ The framework enforces structured, state-bound, auditable AI agent execution loo
 *   **[[Loop Catalog|loop-catalog]]** — List of all available pre-defined loop specs across core, engineering, platform, and governance.
 *   **[[Best Practices|best-practices]]** — Standards on input validation, idempotency, and state transitions.
 *   **[[Customization|customization]]** — Instructions on modifying and creating your own loops.
-*   **[[Troubleshooting|troubleshooting]]** — Resolving loop failures, timeout limits, and rule evaluation conflicts.
+*   **[[Troubleshooting|troubleshooting]]** — Resolving loop failures, timeout limits, and state transitions.
+*   **[[Glossary|glossary]]** — Business, software engineering, AI/LLM, and repository-specific terminology.
 
 ---
 
