@@ -30,6 +30,7 @@ The framework enforces structured, state-bound, auditable AI agent execution loo
 
 ## 📐 Technical Architecture & Reports
 
+*   **[[Platform Audit Report|platform-audit-report]]** — Chief Enterprise Architect-level platform audit and capability assessment of the Loop Engineering framework.
 *   **[[Architecture|architecture]]** — The technical design and execution framework of the rule evaluation library.
 *   **[[Classification Matrix|classification-matrix]]** — Auditing the origin and generalization levels of loop assets.
 *   **[[Dependency Graph|dependency-graph]]** — How loops link together and trigger subsequent runs.
