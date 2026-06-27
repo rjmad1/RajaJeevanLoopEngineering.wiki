@@ -11,7 +11,7 @@ The framework enforces structured, state-bound, auditable AI agent execution loo
 *   **[[Introduction|introduction]]** — Core goals, motivation, and overview of the loop engineering framework.
 *   **[[Quick Start|quick-start]]** — How to clone the library, run local validations, and kick off your first loops.
 *   **[[Project Loops Ready Reckoner|project-loops-ready-reckoner]]** — **(Highly Recommended)** A complete step-by-step sequential playbook mapping specific loops to **Greenfield**, **Brownfield**, **Modernization**, and **Incident Response** projects.
-*   **[[AEOS — Loop Instructions by Project Type|aeos-loop-instructions-by-project-type]]** — **(Ready Reckoner)** Copy-paste ready instructions for every loop, segmented by project type (Greenfield, Brownfield, Modernisation, Open Source, and Maintenance).
+*   ****[[AEOS — Loop Instructions by Project Type|aeos-loop-instructions-by-project-type]]** — **(Ready Reckoner)**** Copy-paste ready instructions for every loop, segmented by project type (Greenfield, Brownfield, Modernisation, Open Source, and Maintenance).
 *   **[[Migration Guide|migration-guide]]** — How to integrate this library into pre-existing codebases.
 *   **[[Developer & PM Use Cases|developer-and-pm-use-cases]]** — Practical scenarios and value propositions for engineers, architects, and product managers.
 
