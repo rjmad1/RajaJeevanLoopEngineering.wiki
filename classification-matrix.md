@@ -16,6 +16,5 @@ This matrix classifies the loop specifications, standards, and assets from the o
 | `LOOP-201` to `LOOP-212` (Plat) | **Mixed / General Purpose** | Abstracted platform and integration validation, resilience testing, FinOps, and traffic checks. |
 | `LOOP-301` to `LOOP-307` (Gov) | **General Purpose** | General governance tasks (ADR generation, compliance, doc governance, telemetry, and SaaS optimization). |
 | `LOOP-401` to `LOOP-406` (Rel) | **General Purpose** | Release planning, deployment validation, edge rollbacks, and feature flag lifecycles. |
-| `LOOP-501` to `LOOP-503` (Strat) | **General Purpose** | Strategy loops for architecture discovery and roadmap prioritization. |
 | `shared/rules/` (Java code) | **General Purpose** | Thread-safe condition expression evaluator. Remapped package imports. |
 | `shared/execution/` (Java code) | **Mixed** | Contained generic retry and circuit-breaker code alongside WhatsApp clients. Decoupled and harvested only core execution utilities. |
