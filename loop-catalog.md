@@ -76,3 +76,4 @@ This catalog indexes all generalized loops available in the General Purpose Loop
 | **LOOP-405** | Experimentation Guardrail | Release | High | LOOP-006 | Tracking live A/B test metrics and terminating failing variants. |
 | **LOOP-406** | Edge Deployment Rollback | Release | High | LOOP-006 | Monitoring containerized edge apps and executing local rollbacks. |
 | **LOOP-407** | Synthetic User Verification | Release | High | LOOP-006 | Runs continuous simulated E2E workflows on production to detect silent UI degradations. |
+| **LOOP-502** | Product Intelligence Architect | Strategy | High | LOOP-501 | Continuously build and maintain a complete understanding of a product to identify opportunities. |
