@@ -35,7 +35,7 @@ Or copy the source files from `code/src/main/java/com/rajajeevan/loop/` directly
    mkdir -p docs/loops/core/
    mkdir -p docs/discovery/reflections/
    ```
-2. Read the standard specification for discovery in [LOOP-001-Architecture-Discovery.md](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-001-Architecture-Discovery.md).
+2. Read the standard specification for discovery in [LOOP-001-Architecture-Discovery.md](../loops/core/LOOP-001-Architecture-Discovery.md).
 3. Initialize the run using the template in [STATUS-TEMPLATE.md](../templates/STATUS-TEMPLATE.md) and save it as `docs/loops/core/STATUS-001.md`.
 4. Trigger your agent or run a script to scan the workspace and generate the module catalog.
 5. Once completed, write the per-run review using the template in [REVIEW-TEMPLATE.md](../templates/REVIEW-TEMPLATE.md) and commit the changes!

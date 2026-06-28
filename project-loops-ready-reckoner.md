@@ -74,13 +74,13 @@ graph TD
 
 | Step | Loop ID & File Link | Objective | Input Artefacts | Output Artefacts | Key Gate / Guardrail |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | [LOOP-301 — ADR Generation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/governance/LOOP-301-ADR-Generation.md) | Formulate core architectural decisions. | Business constraints, target stack description | Architectural Decision Record (ADR) | **GATE-1:** Principal approval of target tech stack and database choices. |
-| **2** | [LOOP-104 — Documentation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/engineering/LOOP-104-Documentation.md) | Author API contracts and specs first. | Approved ADR | OpenAPI schemas, Module Catalog, readme | **GATE-1:** API Contract validation check. |
-| **3** | [LOOP-001 — Architecture Discovery](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-001-Architecture-Discovery.md) | Parse workspace structure to establish boundaries. | Initial workspace directories | `dependency-map.md`, `technology-stack.md` | **GATE-2:** Warn if unexpected external frameworks are identified. |
-| **4** | [LOOP-103 — Test Generation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/engineering/LOOP-103-Test-Generation.md) | Generate interface test harnesses (Test-First). | OpenAPI schema, module contracts | Unit & Mock Test templates | Assert that mock responses conform strictly to documentation. |
-| **5** | [LOOP-005 — Implementation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-005-Implementation.md) | Code generation matching specs and passing tests. | Context package, task details, test harness | Source code files, code check-ins | Enforce YAGNI: do not implement classes not in the approved spec. |
-| **6** | [LOOP-202 — Integration Validation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/platform/LOOP-202-Integration-Validation.md) | Verify integration between newly built modules. | Compiled classes, module catalog | Integration test reports | **GATE-1:** 100% test pass required. |
-| **7** | [LOOP-304 — Release Readiness](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/governance/LOOP-304-Release-Readiness.md) | Ensure project builds clean, docs are sync'd, and ready to tag. | Git delta, test run status | Verification scorecard | **GATE-1:** Compliance check and security scans. |
+| **1** | [LOOP-301 — ADR Generation](../loops/governance/LOOP-301-ADR-Generation.md) | Formulate core architectural decisions. | Business constraints, target stack description | Architectural Decision Record (ADR) | **GATE-1:** Principal approval of target tech stack and database choices. |
+| **2** | [LOOP-104 — Documentation](../loops/engineering/LOOP-104-Documentation.md) | Author API contracts and specs first. | Approved ADR | OpenAPI schemas, Module Catalog, readme | **GATE-1:** API Contract validation check. |
+| **3** | [LOOP-001 — Architecture Discovery](../loops/core/LOOP-001-Architecture-Discovery.md) | Parse workspace structure to establish boundaries. | Initial workspace directories | `dependency-map.md`, `technology-stack.md` | **GATE-2:** Warn if unexpected external frameworks are identified. |
+| **4** | [LOOP-103 — Test Generation](../loops/engineering/LOOP-103-Test-Generation.md) | Generate interface test harnesses (Test-First). | OpenAPI schema, module contracts | Unit & Mock Test templates | Assert that mock responses conform strictly to documentation. |
+| **5** | [LOOP-005 — Implementation](../loops/core/LOOP-005-Implementation.md) | Code generation matching specs and passing tests. | Context package, task details, test harness | Source code files, code check-ins | Enforce YAGNI: do not implement classes not in the approved spec. |
+| **6** | [LOOP-202 — Integration Validation](../loops/platform/LOOP-202-Integration-Validation.md) | Verify integration between newly built modules. | Compiled classes, module catalog | Integration test reports | **GATE-1:** 100% test pass required. |
+| **7** | [LOOP-304 — Release Readiness](../loops/governance/LOOP-304-Release-Readiness.md) | Ensure project builds clean, docs are sync'd, and ready to tag. | Git delta, test run status | Verification scorecard | **GATE-1:** Compliance check and security scans. |
 
 ---
 
@@ -105,12 +105,12 @@ graph TD
 
 | Step | Loop ID & File Link | Objective | Input Artefacts | Output Artefacts | Key Gate / Guardrail |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | [LOOP-002 — Context Assembly](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-002-Context-Assembly.md) | Locate exact files, functions, and files affected. | Feature/Bug task description, codebase | `context-package.md`, `implementation-context.md` | Parse imports to map dependencies; alert on boundary crossing. |
-| **2** | [LOOP-103 — Test Generation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/engineering/LOOP-103-Test-Generation.md) | Create regression tests matching current behavior. | Unmodified target code, spec sheet | Regression test files | Capture behavior invariants before introducing modifications. |
-| **3** | [LOOP-005 — Implementation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-005-Implementation.md) | Implement modifications using the Maker role. | `execution-plan.md`, test cases | Code diff, modified files | Scope control: reject any edits outside target files. |
-| **4** | [LOOP-006 — Verification](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-006-Verification.md) | Validate tests and ensure no regression exists. | Implementation diff, verification suite | `verification-report.md` | **GATE-1:** Verification confidence score must exceed `90%`. |
-| **5** | [LOOP-102 — Refactoring](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/engineering/LOOP-102-Refactoring.md) | Clean up adjacent tech debt touched by the change. | Modified code, code quality report | Cleaner code structure (no behavior edits) | **GATE-1:** Prohibited from altering public API signatures. |
-| **6** | [LOOP-303 — Compliance](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/governance/LOOP-303-Compliance.md) | Audit security policies and dependency licensing. | Final change set, project configuration | Compliance report | **GATE-1:** 0 credentials leaks or GPL imports allowed. |
+| **1** | [LOOP-002 — Context Assembly](../loops/core/LOOP-002-Context-Assembly.md) | Locate exact files, functions, and files affected. | Feature/Bug task description, codebase | `context-package.md`, `implementation-context.md` | Parse imports to map dependencies; alert on boundary crossing. |
+| **2** | [LOOP-103 — Test Generation](../loops/engineering/LOOP-103-Test-Generation.md) | Create regression tests matching current behavior. | Unmodified target code, spec sheet | Regression test files | Capture behavior invariants before introducing modifications. |
+| **3** | [LOOP-005 — Implementation](../loops/core/LOOP-005-Implementation.md) | Implement modifications using the Maker role. | `execution-plan.md`, test cases | Code diff, modified files | Scope control: reject any edits outside target files. |
+| **4** | [LOOP-006 — Verification](../loops/core/LOOP-006-Verification.md) | Validate tests and ensure no regression exists. | Implementation diff, verification suite | `verification-report.md` | **GATE-1:** Verification confidence score must exceed `90%`. |
+| **5** | [LOOP-102 — Refactoring](../loops/engineering/LOOP-102-Refactoring.md) | Clean up adjacent tech debt touched by the change. | Modified code, code quality report | Cleaner code structure (no behavior edits) | **GATE-1:** Prohibited from altering public API signatures. |
+| **6** | [LOOP-303 — Compliance](../loops/governance/LOOP-303-Compliance.md) | Audit security policies and dependency licensing. | Final change set, project configuration | Compliance report | **GATE-1:** 0 credentials leaks or GPL imports allowed. |
 
 ---
 
@@ -135,12 +135,12 @@ graph TD
 
 | Step | Loop ID & File Link | Objective | Input Artefacts | Output Artefacts | Key Gate / Guardrail |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | [LOOP-001 — Architecture Discovery](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-001-Architecture-Discovery.md) | Map legacy application components. | Unstructured legacy source directories | Component maps, module catalog | Generate a graphical dependency tree identifying circular references. |
-| **2** | [LOOP-105 — Code Review](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/engineering/LOOP-105-Code-Review.md) | Audit legacy files for code smells and deprecation. | Target source modules | Technical debt inventory | Identify files containing > 500 lines or complex cyclomatic paths. |
-| **3** | [LOOP-103 — Test Generation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/engineering/LOOP-103-Test-Generation.md) | Establish high-coverage integration tests around target boundaries. | Existing system interfaces | API boundary/contract tests | Build tests ensuring that legacy outputs map 1:1 with modernized outputs. |
-| **4** | [LOOP-102 — Refactoring](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/engineering/LOOP-102-Refactoring.md) | Decouple code, extract modules, and migrate names. | Implementation plan, test boundaries | Modular code files | **GATE-1:** Refactoring must not break contract test suites. |
-| **5** | [LOOP-204 — API Contract Validation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/platform/LOOP-204-API-Contract-Validation.md) | Validate modernized API endpoints against legacy behavior. | Dynamic modernized service | API contract evaluation report | **GATE-1:** Strict schema and output equivalence validation. |
-| **6** | [LOOP-302 — Documentation Governance](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/governance/LOOP-302-Documentation-Governance.md) | Align codebase files, wikis, and markdown with new structure. | Modernized codebase, outdated docs | Synchronized architectural docs | Review and update `README.md` and module mapping. |
+| **1** | [LOOP-001 — Architecture Discovery](../loops/core/LOOP-001-Architecture-Discovery.md) | Map legacy application components. | Unstructured legacy source directories | Component maps, module catalog | Generate a graphical dependency tree identifying circular references. |
+| **2** | [LOOP-105 — Code Review](../loops/engineering/LOOP-105-Code-Review.md) | Audit legacy files for code smells and deprecation. | Target source modules | Technical debt inventory | Identify files containing > 500 lines or complex cyclomatic paths. |
+| **3** | [LOOP-103 — Test Generation](../loops/engineering/LOOP-103-Test-Generation.md) | Establish high-coverage integration tests around target boundaries. | Existing system interfaces | API boundary/contract tests | Build tests ensuring that legacy outputs map 1:1 with modernized outputs. |
+| **4** | [LOOP-102 — Refactoring](../loops/engineering/LOOP-102-Refactoring.md) | Decouple code, extract modules, and migrate names. | Implementation plan, test boundaries | Modular code files | **GATE-1:** Refactoring must not break contract test suites. |
+| **5** | [LOOP-204 — API Contract Validation](../loops/platform/LOOP-204-API-Contract-Validation.md) | Validate modernized API endpoints against legacy behavior. | Dynamic modernized service | API contract evaluation report | **GATE-1:** Strict schema and output equivalence validation. |
+| **6** | [LOOP-302 — Documentation Governance](../loops/governance/LOOP-302-Documentation-Governance.md) | Align codebase files, wikis, and markdown with new structure. | Modernized codebase, outdated docs | Synchronized architectural docs | Review and update `README.md` and module mapping. |
 
 ---
 
@@ -166,13 +166,13 @@ graph TD
 
 | Step | Loop ID & File Link | Objective | Input Artefacts | Output Artefacts | Key Gate / Guardrail |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | [LOOP-002 — Context Assembly](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-002-Context-Assembly.md) | Retrieve relevant error logs, stack traces, and source code. | Stack trace, bug ticket | Isolated target context pack | Limit search strictly to the traceback context. |
-| **2** | [LOOP-101 — Bug Fixing](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/engineering/LOOP-101-Bug-Fixing.md) | Determine the root cause of the error. | Log analysis, context files | Root Cause Record | **GATE-2:** If root cause is ambiguous, pause and consult logs. |
-| **3** | [LOOP-103 — Test Generation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/engineering/LOOP-103-Test-Generation.md) | Create a reproduction test confirming the defect. | Root Cause analysis, target class | Failing test (Red phase) | The test must fail precisely due to the incident symptom. |
-| **4** | [LOOP-005 — Implementation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-005-Implementation.md) | Apply targeted hotfix source change. | Reproduction test, bug fix plan | Source patch | Minimal edit constraint: do not modify unrelated variables/formatting. |
-| **5** | [LOOP-006 — Verification](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-006-Verification.md) | Confirm target reproduction test now passes. | Source patch, test suite | `verification-report.md` | **GATE-1:** Verification must pass 100% of integration checks. |
+| **1** | [LOOP-002 — Context Assembly](../loops/core/LOOP-002-Context-Assembly.md) | Retrieve relevant error logs, stack traces, and source code. | Stack trace, bug ticket | Isolated target context pack | Limit search strictly to the traceback context. |
+| **2** | [LOOP-101 — Bug Fixing](../loops/engineering/LOOP-101-Bug-Fixing.md) | Determine the root cause of the error. | Log analysis, context files | Root Cause Record | **GATE-2:** If root cause is ambiguous, pause and consult logs. |
+| **3** | [LOOP-103 — Test Generation](../loops/engineering/LOOP-103-Test-Generation.md) | Create a reproduction test confirming the defect. | Root Cause analysis, target class | Failing test (Red phase) | The test must fail precisely due to the incident symptom. |
+| **4** | [LOOP-005 — Implementation](../loops/core/LOOP-005-Implementation.md) | Apply targeted hotfix source change. | Reproduction test, bug fix plan | Source patch | Minimal edit constraint: do not modify unrelated variables/formatting. |
+| **5** | [LOOP-006 — Verification](../loops/core/LOOP-006-Verification.md) | Confirm target reproduction test now passes. | Source patch, test suite | `verification-report.md` | **GATE-1:** Verification must pass 100% of integration checks. |
 | **6** | [Approval Gate] | Promptly elevate to human gatekeepers for release sign-off. | Complete hotfix patch, test outcomes | Merge authorization | **GATE-1:** Release Manager and Technical Lead sign-off. |
-| **7** | [LOOP-007 — Reflection](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-007-Reflection.md) | Author a Post-Mortem and catalog the bug root cause. | Incident metadata, patch logs | Reflection post-mortem document | File long-term action items to refactor the vulnerable module later. |
+| **7** | [LOOP-007 — Reflection](../loops/core/LOOP-007-Reflection.md) | Author a Post-Mortem and catalog the bug root cause. | Incident metadata, patch logs | Reflection post-mortem document | File long-term action items to refactor the vulnerable module later. |
 
 ---
 
@@ -198,13 +198,13 @@ graph TD
 
 | Step | Loop ID & File Link | Objective | Input Artefacts | Output Artefacts | Key Gate / Guardrail |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | [LOOP-303 — Compliance](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/governance/LOOP-303-Compliance.md) | Verify CLA signing and license compatibility. | External PR metadata, license files | Compliance report (License validation) | **GATE-1:** Reject immediately if copyleft/GPL libraries are introduced. |
-| **2** | [LOOP-105 — Code Review](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/engineering/LOOP-105-Code-Review.md) | Inspect code structure and run static safety/secret scans. | Contributed files, git diff | Static analysis report, vulnerability logs | **GATE-1:** 0 secrets or hardcoded keys allowed. Audit for injection vulnerabilities. |
-| **3** | [LOOP-002 — Context Assembly](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-002-Context-Assembly.md) | Scope changed modules to prepare test isolation. | Contributed branch files | Context package | Ensure context is isolated to prevent leakage of internal environment vars. |
-| **4** | [LOOP-202 — Integration Validation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/platform/LOOP-202-Integration-Validation.md) | Run testing inside a restricted sandbox environment. | Contributed patch, unit & integration suite | Execution test logs | Execute test commands in isolated containers without repo write secrets. |
-| **5** | [LOOP-204 — API Contract Validation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/platform/LOOP-204-API-Contract-Validation.md) | Verify changes do not break existing public API schemas. | Proposed schemas | Compatibility report | **GATE-1:** Breaking public schemas triggers mandatory version bump rules. |
+| **1** | [LOOP-303 — Compliance](../loops/governance/LOOP-303-Compliance.md) | Verify CLA signing and license compatibility. | External PR metadata, license files | Compliance report (License validation) | **GATE-1:** Reject immediately if copyleft/GPL libraries are introduced. |
+| **2** | [LOOP-105 — Code Review](../loops/engineering/LOOP-105-Code-Review.md) | Inspect code structure and run static safety/secret scans. | Contributed files, git diff | Static analysis report, vulnerability logs | **GATE-1:** 0 secrets or hardcoded keys allowed. Audit for injection vulnerabilities. |
+| **3** | [LOOP-002 — Context Assembly](../loops/core/LOOP-002-Context-Assembly.md) | Scope changed modules to prepare test isolation. | Contributed branch files | Context package | Ensure context is isolated to prevent leakage of internal environment vars. |
+| **4** | [LOOP-202 — Integration Validation](../loops/platform/LOOP-202-Integration-Validation.md) | Run testing inside a restricted sandbox environment. | Contributed patch, unit & integration suite | Execution test logs | Execute test commands in isolated containers without repo write secrets. |
+| **5** | [LOOP-204 — API Contract Validation](../loops/platform/LOOP-204-API-Contract-Validation.md) | Verify changes do not break existing public API schemas. | Proposed schemas | Compatibility report | **GATE-1:** Breaking public schemas triggers mandatory version bump rules. |
 | **6** | [Approval Gate] | Core maintainer performs manual audit and review. | Complete verified PR bundle | Merge approval | **GATE-1:** Review from a designated repo maintainer. |
-| **7** | [LOOP-007 — Reflection](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-007-Reflection.md) | Document the contributor credit and update release log. | PR history, reflection input | Release notes snippet | Register contributor attribution in `CHANGELOG.md`. |
+| **7** | [LOOP-007 — Reflection](../loops/core/LOOP-007-Reflection.md) | Document the contributor credit and update release log. | PR history, reflection input | Release notes snippet | Register contributor attribution in `CHANGELOG.md`. |
 
 ---
 
@@ -230,13 +230,13 @@ graph TD
 
 | Step | Loop ID & File Link | Objective | Input Artefacts | Output Artefacts | Key Gate / Guardrail |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | [LOOP-001 — Architecture Discovery](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-001-Architecture-Discovery.md) | Map transitive dependency tree and resolve conflicts. | Dependency lock files, build scripts | Updated dependency mapping | Run discovery to ensure components do not have circular dependency locks. |
-| **2** | [LOOP-105 — Code Review](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/engineering/LOOP-105-Code-Review.md) | Identify if target package upgrades deprecate codebase APIs. | Target upgrade manifest, source code | API usage deprecation audit | Flag internal functions referencing deprecated library methods. |
-| **3** | [LOOP-005 — Implementation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-005-Implementation.md) | Apply library version bump in build settings. | Build files, target upgrade details | Modified build scripts | Upgrades must be isolated. Do not bundle multiple major upgrades together. |
-| **4** | [LOOP-006 — Verification](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-006-Verification.md) | Execute complete integration and smoke test suites. | Source patch, target test files | `verification-report.md` | **GATE-1:** Compile checks and 100% test coverage pass is mandatory. |
-| **5** | [LOOP-303 — Compliance](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/governance/LOOP-303-Compliance.md) | Verify license terms on the new packages. | Newly pulled packages | License audit logs | Confirm library licenses remain compliant with corporate policy. |
+| **1** | [LOOP-001 — Architecture Discovery](../loops/core/LOOP-001-Architecture-Discovery.md) | Map transitive dependency tree and resolve conflicts. | Dependency lock files, build scripts | Updated dependency mapping | Run discovery to ensure components do not have circular dependency locks. |
+| **2** | [LOOP-105 — Code Review](../loops/engineering/LOOP-105-Code-Review.md) | Identify if target package upgrades deprecate codebase APIs. | Target upgrade manifest, source code | API usage deprecation audit | Flag internal functions referencing deprecated library methods. |
+| **3** | [LOOP-005 — Implementation](../loops/core/LOOP-005-Implementation.md) | Apply library version bump in build settings. | Build files, target upgrade details | Modified build scripts | Upgrades must be isolated. Do not bundle multiple major upgrades together. |
+| **4** | [LOOP-006 — Verification](../loops/core/LOOP-006-Verification.md) | Execute complete integration and smoke test suites. | Source patch, target test files | `verification-report.md` | **GATE-1:** Compile checks and 100% test coverage pass is mandatory. |
+| **5** | [LOOP-303 — Compliance](../loops/governance/LOOP-303-Compliance.md) | Verify license terms on the new packages. | Newly pulled packages | License audit logs | Confirm library licenses remain compliant with corporate policy. |
 | **6** | [Approval Gate] | Run release criteria checks. | Binned test results, CVE resolution data | Deployment release | **GATE-1:** Verification score must hit 100%. |
-| **7** | [LOOP-007 — Reflection](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/core/LOOP-007-Reflection.md) | Catalog resolved vulnerability IDs (CVEs) and logs. | Patch details | Reflection entry | Record the resolved CVE numbers and upgrade paths for future reference. |
+| **7** | [LOOP-007 — Reflection](../loops/core/LOOP-007-Reflection.md) | Catalog resolved vulnerability IDs (CVEs) and logs. | Patch details | Reflection entry | Record the resolved CVE numbers and upgrade paths for future reference. |
 
 ---
 
@@ -379,7 +379,62 @@ This forces all agent modifications and human PR contributions to be systematica
 
 | Step | Loop ID & File Link | Objective | Input Artefacts | Output Artefacts | Key Gate / Guardrail |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **+** | [LOOP-107 — Minimal System Diagram Generation](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/engineering/LOOP-107-Minimal-System-Diagram-Generation.md) | Generate system diagrams | Codebase context | Architecture diagrams | Verify diagram matches current state |
-| **+** | [LOOP-408 — Delivery Change Steward](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/release/LOOP-408-Delivery-Change-Steward.md) | Oversee delivery changes | Release notes | Delivery approvals | GATE-1: Release sign-off |
-| **+** | [LOOP-502 — Product Intelligence Architect](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/strategy/LOOP-502-Product-Intelligence-Architect.md) | Strategic product intelligence | Market/Product data | Strategic insights | Review by product owners |
-| **+** | [LOOP-504 — Knowledge Integrity Steward](https://github.com/rjmad1/RajaJeevanLoopEngineering/blob/main/loops/strategy/LOOP-504-Knowledge-Integrity-Steward.md) | Ensure documentation integrity | Wiki/Docs | Verified knowledge base | Must pass knowledge consistency checks |
+| **+** | [LOOP-107 — Minimal System Diagram Generation](../loops/engineering/LOOP-107-Minimal-System-Diagram-Generation.md) | Generate system diagrams | Codebase context | Architecture diagrams | Verify diagram matches current state |
+| **+** | [LOOP-408 — Delivery Change Steward](../loops/release/LOOP-408-Delivery-Change-Steward.md) | Oversee delivery changes | Release notes | Delivery approvals | GATE-1: Release sign-off |
+| **+** | [LOOP-502 — Product Intelligence Architect](../loops/strategy/LOOP-502-Product-Intelligence-Architect.md) | Strategic product intelligence | Market/Product data | Strategic insights | Review by product owners |
+| **+** | [LOOP-503 — Roadmap Prioritization](../loops/strategy/LOOP-503-Roadmap-Prioritization.md) | Product Roadmap generation | Ranked Opportunities | Prioritized Backlog | Approval from Stakeholders |
+| **+** | [LOOP-504 — Knowledge Integrity Steward](../loops/strategy/LOOP-504-Knowledge-Integrity-Steward.md) | Ensure documentation integrity | Wiki/Docs | Verified knowledge base | Must pass knowledge consistency checks |
+| **+** | [LOOP-505 — Feature Definition](../loops/strategy/LOOP-505-Feature-Definition.md) | Feature definition & PRD generation | Roadmap item | PRD, Wireframes | PRD Approval |
+| **+** | [LOOP-506 — Go-To-Market Orchestration](../loops/strategy/LOOP-506-Go-To-Market-Orchestration.md) | GTM strategy and launch planning | Feature status | GTM Strategy, Launch Plan | Launch Plan Approval |
+| **LOOP-106** | Customer Journey Analytics | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-006 — Verification | Auto-generated standard template execution for Customer Journey Analytics. |
+| **LOOP-110** | Legacy Strangler | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-004 — Planning, LOOP-006 — Verification | Auto-generated standard template execution for Legacy Strangler. |
+| **LOOP-111** | Technical Debt Remediation | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-004 — Planning, LOOP-006 — Verification | Auto-generated standard template execution for Technical Debt Remediation. |
+| **LOOP-112** | Component Deprecation Lifecycle | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-004 — Planning, LOOP-006 — Verification | Auto-generated standard template execution for Component Deprecation Lifecycle. |
+| **LOOP-113** | Dead Code Elimination | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-004 — Planning, LOOP-006 — Verification | Auto-generated standard template execution for Dead Code Elimination. |
+| **LOOP-130** | Localization and Internationalization Audit | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-004 — Planning, LOOP-006 — Verification | Auto-generated standard template execution for Localization and Internationalization Audit. |
+| **LOOP-150** | Dependency Patching | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-004 — Planning, LOOP-006 — Verification | Auto-generated standard template execution for Dependency Patching. |
+| **LOOP-160** | Database Deadlock Resolution | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-004 — Planning, LOOP-006 — Verification | Auto-generated standard template execution for Database Deadlock Resolution. |
+| **LOOP-161** | Memory Leak Detection | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-004 — Planning, LOOP-006 — Verification | Auto-generated standard template execution for Memory Leak Detection. |
+| **LOOP-170** | Zero-Trust Token Rotation | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-004 — Planning, LOOP-006 — Verification | Auto-generated standard template execution for Zero-Trust Token Rotation. |
+| **LOOP-171** | Secrets Lifecycle Enforcement | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-004 — Planning, LOOP-006 — Verification | Auto-generated standard template execution for Secrets Lifecycle Enforcement. |
+| **LOOP-180** | Environment Drift Audit | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-004 — Planning, LOOP-006 — Verification | Auto-generated standard template execution for Environment Drift Audit. |
+| **LOOP-181** | Container Layer Optimization | Engineering | Medium | LOOP-002 — Context Assembly, LOOP-004 — Planning, LOOP-006 — Verification | Auto-generated standard template execution for Container Layer Optimization. |
+| **LOOP-305** | Telemetry Compliance | Governance | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Telemetry Compliance. |
+| **LOOP-306** | SaaS Cost Optimization | Governance | Medium | LOOP-007 — Reflection | Auto-generated standard template execution for SaaS Cost Optimization. |
+| **LOOP-307** | Regulatory Compliance Drift | Governance | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Regulatory Compliance Drift. |
+| **LOOP-308** | Contract-to-Code Enforcement | Governance | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Contract-to-Code Enforcement. |
+| **LOOP-309** | License Compliance Audit | Governance | Medium | LOOP-006 — Verification | Auto-generated standard template execution for License Compliance Audit. |
+| **LOOP-310** | Infrastructure Cost Attribution | Governance | Medium | LOOP-007 — Reflection | Auto-generated standard template execution for Infrastructure Cost Attribution. |
+| **LOOP-311** | Feature Access Entitlement | Governance | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Feature Access Entitlement. |
+| **LOOP-312** | Data Privacy Anonymization | Governance | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Data Privacy Anonymization. |
+| **LOOP-205** | Multi-Tenant Isolation Audit | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Multi-Tenant Isolation Audit. |
+| **LOOP-206** | Observability Validation | Platform | Medium | LOOP-005 — Implementation | Auto-generated standard template execution for Observability Validation. |
+| **LOOP-207** | Security Validation | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Security Validation. |
+| **LOOP-208** | Data Migration | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Data Migration. |
+| **LOOP-209** | Partner API Degradation | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Partner API Degradation. |
+| **LOOP-210** | API Shadow IT Discovery | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for API Shadow IT Discovery. |
+| **LOOP-211** | FinOps Cloud Bursting | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for FinOps Cloud Bursting. |
+| **LOOP-212** | Chaos Engineering Resilience | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Chaos Engineering Resilience. |
+| **LOOP-213** | Multi-Region State Sync | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Multi-Region State Sync. |
+| **LOOP-214** | Resource Quota Guardrail | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Resource Quota Guardrail. |
+| **LOOP-215** | Secret Leakage Prevention | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Secret Leakage Prevention. |
+| **LOOP-216** | Database Index Optimization | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Database Index Optimization. |
+| **LOOP-217** | System Event Idempotency | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for System Event Idempotency. |
+| **LOOP-218** | Backward Compatibility Verification | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Backward Compatibility Verification. |
+| **LOOP-219** | Load Balancing Anomaly Mitigation | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Load Balancing Anomaly Mitigation. |
+| **LOOP-220** | API Rate Limiting Guardrail | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for API Rate Limiting Guardrail. |
+| **LOOP-221** | Accessibility Compliance Guardrail | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Accessibility Compliance Guardrail. |
+| **LOOP-222** | Telemetry Anomaly Detection | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Telemetry Anomaly Detection. |
+| **LOOP-223** | Multi-Cloud Disaster Recovery | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Multi-Cloud Disaster Recovery. |
+| **LOOP-224** | Edge Cache Invalidation | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Edge Cache Invalidation. |
+| **LOOP-225** | Cross-Site Scripting Guardrail | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Cross-Site Scripting Guardrail. |
+| **LOOP-226** | Tenant Onboarding Validation | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Tenant Onboarding Validation. |
+| **LOOP-227** | Third-Party Webhook Reliability | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Third-Party Webhook Reliability. |
+| **LOOP-228** | Log Aggregation Sanity | Platform | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Log Aggregation Sanity. |
+| **LOOP-401** | Release Checklist | Release | Medium | LOOP-304 — Release Readiness | Auto-generated standard template execution for Release Checklist. |
+| **LOOP-402** | Deployment Validation | Release | Medium | LOOP-401 — Release Checklist | Auto-generated standard template execution for Deployment Validation. |
+| **LOOP-403** | Post-Release Verification | Release | Medium | LOOP-402 — Deployment Validation | Auto-generated standard template execution for Post-Release Verification. |
+| **LOOP-404** | Feature Flag Lifecycle | Release | Medium | LOOP-006 — Verification, LOOP-007 — Reflection | Auto-generated standard template execution for Feature Flag Lifecycle. |
+| **LOOP-405** | Experimentation Guardrail | Release | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Experimentation Guardrail. |
+| **LOOP-406** | Edge Deployment Rollback | Release | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Edge Deployment Rollback. |
+| **LOOP-407** | Synthetic User Verification | Release | Medium | LOOP-006 — Verification | Auto-generated standard template execution for Synthetic User Verification. |
