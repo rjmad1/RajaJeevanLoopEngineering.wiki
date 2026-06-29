@@ -22,6 +22,7 @@ The framework enforces structured, state-bound, auditable AI agent execution loo
 *   **[[Philosophy|philosophy]]** — Why loop engineering is used to prevent over-engineering and regression.
 *   **[[Concepts|concepts]]** — Details about Makers, Checkers, and Gates.
 *   **[[Loop Catalog|loop-catalog]]** — List of all available pre-defined loop specs across core, engineering, platform, and governance.
+*   **[[PM Deliverables Catalog|pm-deliverables-catalog]]** — Comprehensive catalog of Product Management deliverables aligned to loop stages.
 *   **[[Best Practices|best-practices]]** — Standards on input validation, idempotency, and state transitions.
 *   **[[Customization|customization]]** — Instructions on modifying and creating your own loops.
 *   **[[Troubleshooting|troubleshooting]]** — Resolving loop failures, timeout limits, and state transitions.
